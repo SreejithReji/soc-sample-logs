@@ -1,0 +1,501 @@
+EventID,TimeGenerated,EventType,SourceIP,Username,Workstation,Description,LogonType,Status
+4672,2024-01-15 06:00:50,PrivilegeUse,10.0.0.14,rjones,SERVER-FILE-02,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 06:02:28,FileAccess,10.0.0.5,alee,DESKTOP-HR-042,An object was accessed,2,0x0
+4672,2024-01-15 06:04:00,PrivilegeUse,10.0.0.8,kbrown,SERVER-WEB-01,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 06:05:20,SuccessLogon,10.0.0.8,alee,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:06:33,SuccessLogon,10.0.0.14,cjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 06:08:18,FileAccess,10.0.0.5,hpatel,DESKTOP-MKT-002,An object was accessed,2,0x0
+4624,2024-01-15 06:09:19,SuccessLogon,172.16.0.8,rjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 06:11:01,FileAccess,10.0.0.7,kbrown,SERVER-FILE-02,An object was accessed,2,0x0
+4672,2024-01-15 06:12:33,PrivilegeUse,10.0.0.8,cjones,SERVER-WEB-01,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 06:13:28,SuccessLogon,10.0.0.5,rjones,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4663,2024-01-15 06:15:27,FileAccess,192.168.1.100,alee,DESKTOP-MKT-007,An object was accessed,2,0x0
+4624,2024-01-15 06:16:46,SuccessLogon,10.0.0.9,dthomas,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4672,2024-01-15 06:18:20,PrivilegeUse,192.168.1.100,cjones,DESKTOP-FIN-011,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 06:19:03,SuccessLogon,192.168.1.100,twilson,SERVER-WEB-01,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:19:55,SuccessLogon,172.16.0.8,twilson,SERVER-DC-01,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:21:07,SuccessLogon,10.0.0.5,dthomas,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:23:00,SuccessLogon,10.0.0.12,cjones,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:24:59,SuccessLogon,192.168.1.100,kbrown,SERVER-DC-01,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:26:25,SuccessLogon,172.16.0.5,twilson,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:27:19,SuccessLogon,10.0.0.9,alee,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 06:28:20,FileAccess,10.0.0.12,rjones,SERVER-FILE-02,An object was accessed,2,0x0
+4624,2024-01-15 06:29:01,SuccessLogon,10.0.0.14,jsmith,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:30:39,SuccessLogon,192.168.1.100,jsmith,SERVER-DC-01,An account was successfully logged on,2,0x0
+4672,2024-01-15 06:32:39,PrivilegeUse,192.168.1.100,mwalker,SERVER-FILE-02,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 06:33:51,FileAccess,10.0.0.7,kbrown,SERVER-WEB-01,An object was accessed,2,0x0
+4672,2024-01-15 06:35:13,PrivilegeUse,10.0.0.14,dthomas,DESKTOP-HR-018,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 06:36:54,SuccessLogon,172.16.0.8,cjones,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4663,2024-01-15 06:38:13,FileAccess,10.0.0.7,mwalker,DESKTOP-MKT-007,An object was accessed,2,0x0
+4624,2024-01-15 06:39:35,SuccessLogon,172.16.0.5,rjones,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:41:35,SuccessLogon,10.0.0.12,alee,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4672,2024-01-15 06:43:06,PrivilegeUse,172.16.0.5,twilson,DESKTOP-MKT-002,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 06:44:15,SuccessLogon,10.0.0.12,rjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4672,2024-01-15 06:45:26,PrivilegeUse,172.16.0.5,twilson,SERVER-FILE-02,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 06:46:30,SuccessLogon,192.168.1.105,kbrown,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 06:48:25,FileAccess,10.0.0.5,mwalker,SERVER-FILE-02,An object was accessed,2,0x0
+4663,2024-01-15 06:49:57,FileAccess,192.168.1.100,kbrown,DESKTOP-MKT-007,An object was accessed,2,0x0
+4672,2024-01-15 06:51:41,PrivilegeUse,172.16.0.8,hpatel,DESKTOP-FIN-011,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 06:53:36,FileAccess,10.0.0.12,mwalker,DESKTOP-HR-018,An object was accessed,2,0x0
+4624,2024-01-15 06:54:19,SuccessLogon,10.0.0.14,bsmith,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4672,2024-01-15 06:55:33,PrivilegeUse,10.0.0.8,rjones,SERVER-WEB-01,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 06:56:23,FileAccess,172.16.0.8,alee,DESKTOP-MKT-002,An object was accessed,2,0x0
+4624,2024-01-15 06:58:19,SuccessLogon,192.168.1.100,cjones,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4624,2024-01-15 06:59:58,SuccessLogon,10.0.0.5,hpatel,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4663,2024-01-15 07:01:38,FileAccess,10.0.0.14,mwalker,SERVER-DC-01,An object was accessed,2,0x0
+4663,2024-01-15 07:02:45,FileAccess,192.168.1.100,rjones,DESKTOP-MKT-002,An object was accessed,2,0x0
+4624,2024-01-15 07:04:16,SuccessLogon,10.0.0.8,mwalker,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:06:02,SuccessLogon,10.0.0.8,cjones,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4663,2024-01-15 07:07:36,FileAccess,10.0.0.8,bsmith,DESKTOP-FIN-011,An object was accessed,2,0x0
+4663,2024-01-15 07:08:33,FileAccess,172.16.0.5,rjones,SERVER-WEB-01,An object was accessed,2,0x0
+4663,2024-01-15 07:09:14,FileAccess,192.168.1.105,alee,SERVER-DC-01,An object was accessed,2,0x0
+4624,2024-01-15 07:09:59,SuccessLogon,10.0.0.14,cjones,SERVER-WEB-01,An account was successfully logged on,2,0x0
+4672,2024-01-15 07:11:49,PrivilegeUse,10.0.0.9,bsmith,DESKTOP-HR-018,Special privileges assigned to new logon,2,0x0
+4672,2024-01-15 07:12:40,PrivilegeUse,10.0.0.5,kbrown,DESKTOP-MKT-002,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 07:13:36,SuccessLogon,192.168.1.100,cjones,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:15:02,SuccessLogon,192.168.1.105,bsmith,SERVER-DC-01,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:16:10,SuccessLogon,192.168.1.105,rjones,SERVER-WEB-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 07:18:04,FileAccess,10.0.0.7,alee,DESKTOP-DEV-003,An object was accessed,2,0x0
+4672,2024-01-15 07:19:27,PrivilegeUse,172.16.0.5,cjones,DESKTOP-HR-042,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 07:20:28,FileAccess,172.16.0.8,mwalker,DESKTOP-HR-042,An object was accessed,2,0x0
+4672,2024-01-15 07:21:42,PrivilegeUse,172.16.0.8,rjones,DESKTOP-MKT-002,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 07:23:23,FileAccess,192.168.1.105,alee,DESKTOP-DEV-003,An object was accessed,2,0x0
+4624,2024-01-15 07:24:13,SuccessLogon,172.16.0.8,dthomas,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:25:14,SuccessLogon,10.0.0.9,bsmith,SERVER-WEB-01,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:26:01,SuccessLogon,10.0.0.12,dthomas,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:27:27,SuccessLogon,10.0.0.14,twilson,SERVER-DC-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 07:28:52,FileAccess,10.0.0.8,hpatel,DESKTOP-HR-042,An object was accessed,2,0x0
+4624,2024-01-15 07:29:38,SuccessLogon,10.0.0.12,alee,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4672,2024-01-15 07:31:03,PrivilegeUse,192.168.1.100,jsmith,SERVER-FILE-02,Special privileges assigned to new logon,2,0x0
+4672,2024-01-15 07:32:57,PrivilegeUse,10.0.0.5,alee,DESKTOP-HR-042,Special privileges assigned to new logon,2,0x0
+4672,2024-01-15 07:34:03,PrivilegeUse,172.16.0.8,kbrown,SERVER-DC-01,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 07:34:57,SuccessLogon,172.16.0.8,twilson,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:36:34,SuccessLogon,10.0.0.7,cjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:38:08,SuccessLogon,10.0.0.14,rjones,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:39:59,SuccessLogon,10.0.0.7,dthomas,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:40:43,SuccessLogon,10.0.0.14,rjones,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:42:08,SuccessLogon,10.0.0.9,bsmith,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4624,2024-01-15 07:44:00,SuccessLogon,192.168.1.100,mwalker,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4663,2024-01-15 07:44:49,FileAccess,10.0.0.5,twilson,DESKTOP-MKT-002,An object was accessed,2,0x0
+4663,2024-01-15 07:46:43,FileAccess,10.0.0.12,rjones,DESKTOP-HR-018,An object was accessed,2,0x0
+4663,2024-01-15 07:48:22,FileAccess,192.168.1.100,kbrown,SERVER-WEB-01,An object was accessed,2,0x0
+4672,2024-01-15 07:49:24,PrivilegeUse,10.0.0.5,kbrown,DESKTOP-FIN-011,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 07:51:01,SuccessLogon,192.168.1.105,jsmith,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4672,2024-01-15 07:51:58,PrivilegeUse,10.0.0.5,kbrown,SERVER-DC-01,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 07:53:38,FileAccess,10.0.0.5,dthomas,DESKTOP-HR-042,An object was accessed,2,0x0
+4672,2024-01-15 07:55:08,PrivilegeUse,10.0.0.5,jsmith,DESKTOP-HR-042,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 07:56:59,SuccessLogon,10.0.0.5,bsmith,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 07:58:02,FileAccess,10.0.0.5,bsmith,DESKTOP-HR-042,An object was accessed,2,0x0
+4672,2024-01-15 07:59:09,PrivilegeUse,192.168.1.100,alee,DESKTOP-MKT-007,Special privileges assigned to new logon,2,0x0
+4672,2024-01-15 08:00:30,PrivilegeUse,172.16.0.5,cjones,SERVER-DC-01,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 08:01:50,SuccessLogon,10.0.0.14,alee,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:03:42,SuccessLogon,10.0.0.14,mwalker,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:04:30,FileAccess,10.0.0.8,mwalker,SERVER-WEB-01,An object was accessed,2,0x0
+4624,2024-01-15 08:05:37,SuccessLogon,192.168.1.100,hpatel,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:07:04,SuccessLogon,10.0.0.7,hpatel,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:08:05,SuccessLogon,10.0.0.12,kbrown,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:09:00,SuccessLogon,10.0.0.5,twilson,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:09:54,SuccessLogon,10.0.0.8,twilson,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:11:08,SuccessLogon,10.0.0.5,twilson,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:11:51,FileAccess,10.0.0.5,bsmith,SERVER-WEB-01,An object was accessed,2,0x0
+4672,2024-01-15 08:13:04,PrivilegeUse,10.0.0.9,kbrown,DESKTOP-HR-042,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 08:14:05,SuccessLogon,172.16.0.5,dthomas,SERVER-WEB-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:15:20,FileAccess,10.0.0.7,cjones,SERVER-WEB-01,An object was accessed,2,0x0
+4624,2024-01-15 08:16:58,SuccessLogon,192.168.1.100,dthomas,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:18:31,SuccessLogon,172.16.0.5,alee,SERVER-WEB-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:19:25,FileAccess,172.16.0.8,rjones,DESKTOP-MKT-007,An object was accessed,2,0x0
+4624,2024-01-15 08:20:45,SuccessLogon,10.0.0.7,bsmith,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:21:31,FileAccess,10.0.0.14,kbrown,DESKTOP-DEV-003,An object was accessed,2,0x0
+4624,2024-01-15 08:23:11,SuccessLogon,192.168.1.105,jsmith,DESKTOP-MKT-007,An account was successfully logged on,2,0x0
+4624,2024-01-15 08:24:15,SuccessLogon,10.0.0.12,mwalker,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4672,2024-01-15 08:26:04,PrivilegeUse,10.0.0.12,jsmith,DESKTOP-MKT-007,Special privileges assigned to new logon,2,0x0
+4663,2024-01-15 08:27:01,FileAccess,192.168.1.105,cjones,DESKTOP-DEV-003,An object was accessed,2,0x0
+4624,2024-01-15 08:28:54,SuccessLogon,10.0.0.7,alee,SERVER-DC-01,An account was successfully logged on,2,0x0
+4672,2024-01-15 08:30:38,PrivilegeUse,10.0.0.9,mwalker,DESKTOP-FIN-011,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 08:31:42,SuccessLogon,10.0.0.9,alee,SERVER-DC-01,An account was successfully logged on,2,0x0
+4672,2024-01-15 08:32:37,PrivilegeUse,10.0.0.5,dthomas,DESKTOP-MKT-002,Special privileges assigned to new logon,2,0x0
+4624,2024-01-15 08:33:48,SuccessLogon,192.168.1.100,mwalker,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:35:45,FileAccess,10.0.0.8,bsmith,DESKTOP-HR-042,An object was accessed,2,0x0
+4624,2024-01-15 08:37:13,SuccessLogon,192.168.1.105,cjones,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4663,2024-01-15 08:38:47,FileAccess,192.168.1.105,bsmith,DESKTOP-HR-018,An object was accessed,2,0x0
+4663,2024-01-15 08:40:09,FileAccess,192.168.1.100,dthomas,DESKTOP-HR-042,An object was accessed,2,0x0
+4625,2024-01-15 08:40:30,FailedLogon,185.220.101.45,svc_sql,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4663,2024-01-15 08:40:37,FileAccess,10.0.0.5,rjones,DESKTOP-FIN-011,An object was accessed,2,0x0
+4625,2024-01-15 08:41:00,FailedLogon,185.220.101.45,guest,DESKTOP-HR-042,An account failed to log on,3,0xC000006D
+4740,2024-01-15 08:41:26,AccountLockout,185.220.101.45,svc_backup,SERVER-DC-01,A user account was locked out,0,0x0
+4624,2024-01-15 08:41:54,SuccessLogon,172.16.0.5,dthomas,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4625,2024-01-15 08:42:00,FailedLogon,185.220.101.45,administrator,SERVER-DC-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 08:42:08,FailedLogon,185.220.101.45,svc_backup,DESKTOP-MKT-007,An account failed to log on,3,0xC000006A
+4624,2024-01-15 08:42:38,SuccessLogon,192.168.1.105,kbrown,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4740,2024-01-15 08:43:03,AccountLockout,185.220.101.45,admin,SERVER-DC-01,A user account was locked out,0,0x0
+4624,2024-01-15 08:43:09,SuccessLogon,10.0.0.8,hpatel,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4625,2024-01-15 08:43:23,FailedLogon,185.220.101.45,system,DESKTOP-DEV-003,An account failed to log on,3,0xC0000064
+4624,2024-01-15 08:43:33,SuccessLogon,172.16.0.5,mwalker,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4625,2024-01-15 08:43:39,FailedLogon,185.220.101.45,administrator,DESKTOP-MKT-007,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:44:03,FailedLogon,185.220.101.45,root,DESKTOP-HR-042,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:44:12,FailedLogon,185.220.101.45,admin,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4663,2024-01-15 08:44:38,FileAccess,10.0.0.12,hpatel,DESKTOP-FIN-011,An object was accessed,2,0x0
+4625,2024-01-15 08:45:03,FailedLogon,185.220.101.45,guest,DESKTOP-HR-018,An account failed to log on,3,0xC000006D
+4624,2024-01-15 08:45:27,SuccessLogon,10.0.0.7,rjones,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4625,2024-01-15 08:45:47,FailedLogon,185.220.101.45,system,DESKTOP-MKT-002,An account failed to log on,3,0xC000006D
+4625,2024-01-15 08:46:03,FailedLogon,185.220.101.45,administrator,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:46:15,FailedLogon,185.220.101.45,admin,SERVER-FILE-02,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:46:30,FailedLogon,185.220.101.45,svc_sql,DESKTOP-HR-018,An account failed to log on,3,0xC000006A
+4625,2024-01-15 08:46:38,FailedLogon,185.220.101.45,svc_backup,DESKTOP-HR-018,An account failed to log on,3,0xC000006A
+4625,2024-01-15 08:46:53,FailedLogon,185.220.101.45,system,DESKTOP-HR-018,An account failed to log on,3,0xC0000064
+4672,2024-01-15 08:47:16,PrivilegeUse,10.0.0.9,bsmith,SERVER-WEB-01,Special privileges assigned,2,0x0
+4663,2024-01-15 08:47:24,FileAccess,10.0.0.9,rjones,DESKTOP-HR-018,An object was accessed,2,0x0
+4740,2024-01-15 08:47:42,AccountLockout,185.220.101.45,root,SERVER-DC-01,A user account was locked out,0,0x0
+4672,2024-01-15 08:48:05,PrivilegeUse,10.0.0.5,dthomas,DESKTOP-DEV-003,Special privileges assigned,2,0x0
+4625,2024-01-15 08:48:14,FailedLogon,185.220.101.45,administrator,DESKTOP-MKT-007,An account failed to log on,3,0xC000006D
+4624,2024-01-15 08:48:21,SuccessLogon,172.16.0.5,rjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4740,2024-01-15 08:48:41,AccountLockout,185.220.101.45,root,SERVER-DC-01,A user account was locked out,0,0x0
+4663,2024-01-15 08:48:57,FileAccess,172.16.0.8,kbrown,DESKTOP-FIN-011,An object was accessed,2,0x0
+4624,2024-01-15 08:49:22,SuccessLogon,10.0.0.14,cjones,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4672,2024-01-15 08:49:47,PrivilegeUse,10.0.0.12,twilson,SERVER-FILE-02,Special privileges assigned,2,0x0
+4625,2024-01-15 08:49:55,FailedLogon,185.220.101.45,root,DESKTOP-FIN-011,An account failed to log on,3,0xC000006D
+4624,2024-01-15 08:50:25,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4740,2024-01-15 08:50:50,AccountLockout,185.220.101.45,admin,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 08:51:06,FailedLogon,185.220.101.45,system,DESKTOP-MKT-007,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:51:17,FailedLogon,185.220.101.45,administrator,DESKTOP-HR-042,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:51:44,FailedLogon,185.220.101.45,administrator,SERVER-WEB-01,An account failed to log on,3,0xC000006A
+4624,2024-01-15 08:52:12,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4663,2024-01-15 08:52:28,FileAccess,10.0.0.14,alee,SERVER-FILE-02,An object was accessed,2,0x0
+4625,2024-01-15 08:52:56,FailedLogon,185.220.101.45,guest,SERVER-WEB-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 08:53:26,FailedLogon,185.220.101.45,root,SERVER-WEB-01,An account failed to log on,3,0xC000006D
+4625,2024-01-15 08:53:31,FailedLogon,185.220.101.45,guest,DESKTOP-DEV-003,An account failed to log on,3,0xC000006D
+4663,2024-01-15 08:53:41,FileAccess,10.0.0.9,alee,DESKTOP-FIN-011,An object was accessed,2,0x0
+4663,2024-01-15 08:53:59,FileAccess,172.16.0.5,cjones,DESKTOP-DEV-003,An object was accessed,2,0x0
+4625,2024-01-15 08:54:07,FailedLogon,185.220.101.45,administrator,DESKTOP-HR-042,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:54:18,FailedLogon,185.220.101.45,root,DESKTOP-HR-042,An account failed to log on,3,0xC0000064
+4625,2024-01-15 08:54:32,FailedLogon,185.220.101.45,svc_sql,SERVER-DC-01,An account failed to log on,3,0xC0000064
+4672,2024-01-15 08:54:58,PrivilegeUse,192.168.1.100,hpatel,SERVER-DC-01,Special privileges assigned,2,0x0
+4625,2024-01-15 08:55:27,FailedLogon,185.220.101.45,svc_backup,DESKTOP-MKT-002,An account failed to log on,3,0xC000006D
+4672,2024-01-15 08:55:50,PrivilegeUse,172.16.0.8,jsmith,SERVER-WEB-01,Special privileges assigned,2,0x0
+4624,2024-01-15 08:56:16,SuccessLogon,10.0.0.12,dthomas,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4625,2024-01-15 08:56:22,FailedLogon,185.220.101.45,svc_sql,SERVER-FILE-02,An account failed to log on,3,0xC000006D
+4625,2024-01-15 08:56:33,FailedLogon,185.220.101.45,root,SERVER-FILE-02,An account failed to log on,3,0xC000006A
+4625,2024-01-15 08:56:53,FailedLogon,185.220.101.45,root,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4663,2024-01-15 08:57:07,FileAccess,192.168.1.100,mwalker,SERVER-FILE-02,An object was accessed,2,0x0
+4625,2024-01-15 08:57:20,FailedLogon,185.220.101.45,root,DESKTOP-HR-042,An account failed to log on,3,0xC0000064
+4624,2024-01-15 08:57:32,SuccessLogon,10.0.0.8,dthomas,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4672,2024-01-15 08:57:47,PrivilegeUse,192.168.1.100,alee,DESKTOP-FIN-011,Special privileges assigned,2,0x0
+4672,2024-01-15 08:57:56,PrivilegeUse,10.0.0.9,jsmith,SERVER-FILE-02,Special privileges assigned,2,0x0
+4625,2024-01-15 08:58:09,FailedLogon,185.220.101.45,svc_backup,DESKTOP-HR-018,An account failed to log on,3,0xC000006D
+4740,2024-01-15 08:58:30,AccountLockout,185.220.101.45,system,SERVER-DC-01,A user account was locked out,0,0x0
+4624,2024-01-15 08:58:48,SuccessLogon,192.168.1.105,twilson,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4672,2024-01-15 08:59:09,PrivilegeUse,10.0.0.7,dthomas,SERVER-WEB-01,Special privileges assigned,2,0x0
+4740,2024-01-15 08:59:21,AccountLockout,185.220.101.45,root,SERVER-DC-01,A user account was locked out,0,0x0
+4672,2024-01-15 08:59:34,PrivilegeUse,10.0.0.14,rjones,DESKTOP-MKT-007,Special privileges assigned,2,0x0
+4625,2024-01-15 08:59:52,FailedLogon,185.220.101.45,admin,DESKTOP-MKT-002,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:00:07,FailedLogon,185.220.101.45,administrator,SERVER-FILE-02,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:00:18,FailedLogon,185.220.101.45,root,SERVER-DC-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:00:32,FailedLogon,185.220.101.45,administrator,SERVER-DC-01,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:00:49,FailedLogon,185.220.101.45,guest,DESKTOP-MKT-007,An account failed to log on,3,0xC000006A
+4624,2024-01-15 09:01:15,SuccessLogon,10.0.0.7,twilson,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4672,2024-01-15 09:01:20,PrivilegeUse,10.0.0.8,rjones,SERVER-FILE-02,Special privileges assigned,2,0x0
+4625,2024-01-15 09:01:41,FailedLogon,185.220.101.45,admin,SERVER-WEB-01,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:02:11,FailedLogon,185.220.101.45,admin,SERVER-FILE-02,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:02:38,FailedLogon,185.220.101.45,root,SERVER-DC-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:03:02,FailedLogon,185.220.101.45,root,SERVER-FILE-02,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:03:31,FailedLogon,185.220.101.45,root,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4624,2024-01-15 09:03:39,SuccessLogon,10.0.0.7,kbrown,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4740,2024-01-15 09:03:45,AccountLockout,185.220.101.45,system,SERVER-DC-01,A user account was locked out,0,0x0
+4624,2024-01-15 09:03:51,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4672,2024-01-15 09:04:20,PrivilegeUse,10.0.0.9,jsmith,SERVER-FILE-02,Special privileges assigned,2,0x0
+4624,2024-01-15 09:04:44,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4740,2024-01-15 09:05:08,AccountLockout,185.220.101.45,administrator,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:05:31,FailedLogon,185.220.101.45,guest,DESKTOP-FIN-011,An account failed to log on,3,0xC000006A
+4672,2024-01-15 09:05:36,PrivilegeUse,10.0.0.8,dthomas,DESKTOP-HR-042,Special privileges assigned,2,0x0
+4672,2024-01-15 09:05:41,PrivilegeUse,10.0.0.9,jsmith,SERVER-DC-01,Special privileges assigned,2,0x0
+4740,2024-01-15 09:05:57,AccountLockout,185.220.101.45,admin,SERVER-DC-01,A user account was locked out,0,0x0
+4740,2024-01-15 09:06:15,AccountLockout,185.220.101.45,administrator,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:06:41,FailedLogon,185.220.101.45,guest,SERVER-WEB-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:06:53,FailedLogon,185.220.101.45,administrator,DESKTOP-FIN-011,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:07:01,FailedLogon,185.220.101.45,administrator,DESKTOP-MKT-002,An account failed to log on,3,0xC000006A
+4740,2024-01-15 09:07:24,AccountLockout,185.220.101.45,svc_sql,SERVER-DC-01,A user account was locked out,0,0x0
+4624,2024-01-15 09:07:48,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4625,2024-01-15 09:08:11,FailedLogon,185.220.101.45,guest,DESKTOP-DEV-003,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:08:38,FailedLogon,185.220.101.45,admin,DESKTOP-FIN-011,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:08:55,FailedLogon,185.220.101.45,svc_backup,DESKTOP-HR-042,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:09:11,FailedLogon,185.220.101.45,root,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4672,2024-01-15 09:09:23,PrivilegeUse,10.0.0.14,dthomas,SERVER-FILE-02,Special privileges assigned,2,0x0
+4625,2024-01-15 09:09:32,FailedLogon,185.220.101.45,system,SERVER-WEB-01,An account failed to log on,3,0xC000006D
+4663,2024-01-15 09:10:02,FileAccess,10.0.0.7,dthomas,DESKTOP-FIN-011,An object was accessed,2,0x0
+4625,2024-01-15 09:10:10,FailedLogon,185.220.101.45,administrator,DESKTOP-HR-042,An account failed to log on,3,0xC000006A
+4663,2024-01-15 09:10:30,FileAccess,10.0.0.7,dthomas,SERVER-DC-01,An object was accessed,2,0x0
+4625,2024-01-15 09:10:37,FailedLogon,185.220.101.45,root,DESKTOP-HR-018,An account failed to log on,3,0xC0000064
+4663,2024-01-15 09:10:58,FileAccess,10.0.0.7,dthomas,DESKTOP-MKT-002,An object was accessed,2,0x0
+4624,2024-01-15 09:11:16,SuccessLogon,10.0.0.9,cjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 09:11:34,FileAccess,172.16.0.5,hpatel,DESKTOP-MKT-002,An object was accessed,2,0x0
+4624,2024-01-15 09:11:48,SuccessLogon,10.0.0.7,rjones,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4625,2024-01-15 09:12:16,FailedLogon,185.220.101.45,root,DESKTOP-MKT-002,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:12:24,FailedLogon,185.220.101.45,root,DESKTOP-DEV-003,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:12:51,FailedLogon,185.220.101.45,svc_sql,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:13:17,FailedLogon,185.220.101.45,admin,DESKTOP-FIN-011,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:13:22,FailedLogon,185.220.101.45,root,DESKTOP-HR-018,An account failed to log on,3,0xC0000064
+4740,2024-01-15 09:13:30,AccountLockout,185.220.101.45,admin,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:13:49,FailedLogon,185.220.101.45,guest,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4740,2024-01-15 09:14:14,AccountLockout,185.220.101.45,administrator,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:14:37,FailedLogon,185.220.101.45,root,DESKTOP-DEV-003,An account failed to log on,3,0xC0000064
+4624,2024-01-15 09:14:58,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4672,2024-01-15 09:15:27,PrivilegeUse,10.0.0.9,bsmith,DESKTOP-MKT-007,Special privileges assigned,2,0x0
+4624,2024-01-15 09:15:47,SuccessLogon,10.0.0.5,dthomas,SERVER-DC-01,An account was successfully logged on,2,0x0
+4663,2024-01-15 09:16:14,FileAccess,10.0.0.12,mwalker,SERVER-WEB-01,An object was accessed,2,0x0
+4624,2024-01-15 09:16:42,SuccessLogon,10.0.0.5,jsmith,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4625,2024-01-15 09:17:02,FailedLogon,185.220.101.45,svc_sql,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:17:24,FailedLogon,185.220.101.45,admin,DESKTOP-HR-042,An account failed to log on,3,0xC000006D
+4672,2024-01-15 09:17:31,PrivilegeUse,192.168.1.100,kbrown,SERVER-FILE-02,Special privileges assigned,2,0x0
+4624,2024-01-15 09:17:36,SuccessLogon,192.168.1.100,jsmith,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4624,2024-01-15 09:17:47,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4625,2024-01-15 09:18:10,FailedLogon,185.220.101.45,administrator,SERVER-WEB-01,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:18:35,FailedLogon,185.220.101.45,system,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:18:47,FailedLogon,185.220.101.45,system,SERVER-WEB-01,An account failed to log on,3,0xC000006A
+4672,2024-01-15 09:18:57,PrivilegeUse,10.0.0.14,cjones,DESKTOP-MKT-007,Special privileges assigned,2,0x0
+4625,2024-01-15 09:19:09,FailedLogon,185.220.101.45,guest,SERVER-FILE-02,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:19:30,FailedLogon,185.220.101.45,system,DESKTOP-HR-018,An account failed to log on,3,0xC000006A
+4624,2024-01-15 09:19:44,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4625,2024-01-15 09:20:02,FailedLogon,185.220.101.45,admin,DESKTOP-HR-018,An account failed to log on,3,0xC000006D
+4672,2024-01-15 09:20:09,PrivilegeUse,172.16.0.8,rjones,DESKTOP-HR-042,Special privileges assigned,2,0x0
+4740,2024-01-15 09:20:20,AccountLockout,185.220.101.45,root,SERVER-DC-01,A user account was locked out,0,0x0
+4672,2024-01-15 09:20:37,PrivilegeUse,10.0.0.14,twilson,DESKTOP-FIN-011,Special privileges assigned,2,0x0
+4625,2024-01-15 09:20:50,FailedLogon,185.220.101.45,guest,DESKTOP-FIN-011,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:21:13,FailedLogon,185.220.101.45,system,DESKTOP-HR-042,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:21:24,FailedLogon,185.220.101.45,system,DESKTOP-HR-018,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:21:45,FailedLogon,185.220.101.45,admin,DESKTOP-DEV-003,An account failed to log on,3,0xC000006A
+4740,2024-01-15 09:22:11,AccountLockout,185.220.101.45,system,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:22:39,FailedLogon,185.220.101.45,root,SERVER-WEB-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:22:59,FailedLogon,185.220.101.45,guest,DESKTOP-FIN-011,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:23:27,FailedLogon,185.220.101.45,administrator,DESKTOP-HR-042,An account failed to log on,3,0xC000006D
+4624,2024-01-15 09:23:56,SuccessLogon,172.16.0.8,mwalker,DESKTOP-FIN-011,An account was successfully logged on,2,0x0
+4663,2024-01-15 09:24:03,FileAccess,10.0.0.8,alee,DESKTOP-HR-018,An object was accessed,2,0x0
+4625,2024-01-15 09:24:22,FailedLogon,185.220.101.45,root,DESKTOP-FIN-011,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:24:32,FailedLogon,185.220.101.45,administrator,SERVER-FILE-02,An account failed to log on,3,0xC000006A
+4672,2024-01-15 09:24:50,PrivilegeUse,10.0.0.14,twilson,DESKTOP-DEV-003,Special privileges assigned,2,0x0
+4672,2024-01-15 09:25:14,PrivilegeUse,172.16.0.8,dthomas,DESKTOP-FIN-011,Special privileges assigned,2,0x0
+4663,2024-01-15 09:25:21,FileAccess,172.16.0.5,bsmith,SERVER-WEB-01,An object was accessed,2,0x0
+4625,2024-01-15 09:25:38,FailedLogon,185.220.101.45,administrator,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4624,2024-01-15 09:25:48,SuccessLogon,172.16.0.8,mwalker,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4672,2024-01-15 09:26:10,PrivilegeUse,10.0.0.7,kbrown,SERVER-WEB-01,Special privileges assigned,2,0x0
+4624,2024-01-15 09:26:22,SuccessLogon,10.0.0.7,jsmith,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4624,2024-01-15 09:26:39,SuccessLogon,10.0.0.5,bsmith,SERVER-FILE-02,An account was successfully logged on,2,0x0
+4625,2024-01-15 09:26:54,FailedLogon,185.220.101.45,svc_sql,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:27:06,FailedLogon,185.220.101.45,guest,DESKTOP-DEV-003,An account failed to log on,3,0xC000006D
+4663,2024-01-15 09:27:35,FileAccess,10.0.0.9,alee,DESKTOP-MKT-007,An object was accessed,2,0x0
+4672,2024-01-15 09:27:41,PrivilegeUse,10.0.0.14,alee,DESKTOP-MKT-002,Special privileges assigned,2,0x0
+4672,2024-01-15 09:27:59,PrivilegeUse,172.16.0.8,jsmith,SERVER-FILE-02,Special privileges assigned,2,0x0
+4663,2024-01-15 09:28:05,FileAccess,10.0.0.5,hpatel,DESKTOP-HR-018,An object was accessed,2,0x0
+4625,2024-01-15 09:28:24,FailedLogon,185.220.101.45,administrator,SERVER-FILE-02,An account failed to log on,3,0xC000006D
+4740,2024-01-15 09:28:35,AccountLockout,185.220.101.45,guest,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:29:03,FailedLogon,185.220.101.45,svc_sql,SERVER-WEB-01,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:29:16,FailedLogon,185.220.101.45,svc_backup,DESKTOP-MKT-002,An account failed to log on,3,0xC000006D
+4663,2024-01-15 09:29:42,FileAccess,172.16.0.5,dthomas,SERVER-WEB-01,An object was accessed,2,0x0
+4625,2024-01-15 09:30:03,FailedLogon,185.220.101.45,svc_sql,DESKTOP-DEV-003,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:30:29,FailedLogon,185.220.101.45,admin,SERVER-DC-01,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:30:55,FailedLogon,185.220.101.45,svc_backup,SERVER-DC-01,An account failed to log on,3,0xC000006A
+4624,2024-01-15 09:31:07,SuccessLogon,10.0.0.9,twilson,DESKTOP-HR-018,An account was successfully logged on,2,0x0
+4624,2024-01-15 09:31:14,SuccessLogon,192.168.1.105,rjones,SERVER-DC-01,An account was successfully logged on,2,0x0
+4625,2024-01-15 09:31:42,FailedLogon,185.220.101.45,administrator,DESKTOP-MKT-007,An account failed to log on,3,0xC000006D
+4672,2024-01-15 09:31:53,PrivilegeUse,10.0.0.5,hpatel,DESKTOP-MKT-002,Special privileges assigned,2,0x0
+4625,2024-01-15 09:32:20,FailedLogon,185.220.101.45,system,DESKTOP-DEV-003,An account failed to log on,3,0xC000006A
+4624,2024-01-15 09:32:48,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4624,2024-01-15 09:33:04,SuccessLogon,10.0.0.5,kbrown,DESKTOP-HR-042,An account was successfully logged on,2,0x0
+4625,2024-01-15 09:33:33,FailedLogon,185.220.101.45,system,DESKTOP-FIN-011,An account failed to log on,3,0xC0000064
+4624,2024-01-15 09:33:51,SuccessLogon,192.168.1.100,cjones,DESKTOP-DEV-003,An account was successfully logged on,2,0x0
+4625,2024-01-15 09:34:07,FailedLogon,185.220.101.45,svc_backup,SERVER-FILE-02,An account failed to log on,3,0xC000006D
+4672,2024-01-15 09:34:30,PrivilegeUse,10.0.0.5,hpatel,DESKTOP-FIN-011,Special privileges assigned,2,0x0
+4625,2024-01-15 09:34:57,FailedLogon,185.220.101.45,guest,SERVER-FILE-02,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:35:14,FailedLogon,185.220.101.45,admin,DESKTOP-HR-018,An account failed to log on,3,0xC000006A
+4740,2024-01-15 09:35:39,AccountLockout,185.220.101.45,administrator,SERVER-DC-01,A user account was locked out,0,0x0
+4625,2024-01-15 09:36:06,FailedLogon,185.220.101.45,svc_sql,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4624,2024-01-15 09:36:26,SuccessLogon,10.0.0.8,cjones,DESKTOP-MKT-002,An account was successfully logged on,2,0x0
+4663,2024-01-15 09:36:44,FileAccess,192.168.1.105,rjones,DESKTOP-DEV-003,An object was accessed,2,0x0
+4625,2024-01-15 09:37:06,FailedLogon,185.220.101.45,svc_sql,DESKTOP-MKT-002,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:37:31,FailedLogon,185.220.101.45,admin,SERVER-FILE-02,An account failed to log on,3,0xC000006D
+4625,2024-01-15 09:38:01,FailedLogon,185.220.101.45,system,SERVER-FILE-02,An account failed to log on,3,0xC000006A
+4625,2024-01-15 09:38:08,FailedLogon,185.220.101.45,svc_backup,DESKTOP-DEV-003,An account failed to log on,3,0xC0000064
+4625,2024-01-15 09:38:29,FailedLogon,185.220.101.45,svc_sql,DESKTOP-MKT-007,An account failed to log on,3,0xC000006D
+4624,2024-01-15 09:38:57,SuccessLogon,185.220.101.45,administrator,SERVER-DC-01,An account was successfully logged on,3,0x0
+4625,2024-01-15 09:39:06,FailedLogon,185.220.101.45,svc_sql,DESKTOP-FIN-011,An account failed to log on,3,0xC0000064
+4663,2024-01-15 09:39:11,FileAccess,172.16.0.5,dthomas,DESKTOP-DEV-003,An object was accessed,2,0x0
+4625,2024-01-15 09:39:24,FailedLogon,185.220.101.45,svc_backup,DESKTOP-MKT-002,An account failed to log on,3,0xC000006D
+4672,2024-01-15 09:39:45,PrivilegeUse,172.16.0.5,jsmith,DESKTOP-MKT-007,Normal activity,2,0x0
+4624,2024-01-15 09:39:56,SuccessLogon,10.0.0.14,alee,SERVER-WEB-01,Normal activity,2,0x0
+4698,2024-01-15 09:40:04,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4728,2024-01-15 09:40:22,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+7045,2024-01-15 09:40:32,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4624,2024-01-15 09:40:56,SuccessLogon,192.168.1.100,jsmith,DESKTOP-HR-018,Normal activity,2,0x0
+4698,2024-01-15 09:41:16,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4720,2024-01-15 09:41:23,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4728,2024-01-15 09:41:28,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4663,2024-01-15 09:41:51,FileAccess,10.0.0.8,cjones,SERVER-DC-01,Normal activity,2,0x0
+4663,2024-01-15 09:41:56,FileAccess,10.0.0.9,twilson,DESKTOP-MKT-002,Normal activity,2,0x0
+7045,2024-01-15 09:42:04,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4720,2024-01-15 09:42:14,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4663,2024-01-15 09:42:31,FileAccess,10.0.0.14,kbrown,SERVER-FILE-02,Normal activity,2,0x0
+4688,2024-01-15 09:42:36,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,reg.exe save HKLM\SAM,0,0x0
+7045,2024-01-15 09:42:44,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4698,2024-01-15 09:43:06,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4663,2024-01-15 09:43:29,FileAccess,10.0.0.9,alee,DESKTOP-HR-018,Normal activity,2,0x0
+4672,2024-01-15 09:43:50,PrivilegeUse,172.16.0.5,bsmith,DESKTOP-MKT-007,Normal activity,2,0x0
+4672,2024-01-15 09:44:14,PrivilegeUse,10.0.0.12,jsmith,DESKTOP-HR-018,Normal activity,2,0x0
+7045,2024-01-15 09:44:32,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4720,2024-01-15 09:44:49,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4728,2024-01-15 09:44:58,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4698,2024-01-15 09:45:05,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4672,2024-01-15 09:45:29,PrivilegeUse,172.16.0.5,mwalker,SERVER-FILE-02,Normal activity,2,0x0
+4672,2024-01-15 09:45:37,PrivilegeUse,172.16.0.5,cjones,SERVER-WEB-01,Normal activity,2,0x0
+4728,2024-01-15 09:46:00,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4663,2024-01-15 09:46:16,FileAccess,10.0.0.8,dthomas,DESKTOP-MKT-002,Normal activity,2,0x0
+4698,2024-01-15 09:46:38,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+7045,2024-01-15 09:46:48,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4624,2024-01-15 09:47:03,SuccessLogon,10.0.0.14,cjones,SERVER-FILE-02,Normal activity,2,0x0
+4720,2024-01-15 09:47:18,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4672,2024-01-15 09:47:36,PrivilegeUse,172.16.0.5,mwalker,DESKTOP-DEV-003,Normal activity,2,0x0
+4720,2024-01-15 09:47:47,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4672,2024-01-15 09:47:55,PrivilegeUse,10.0.0.5,rjones,DESKTOP-DEV-003,Normal activity,2,0x0
+4720,2024-01-15 09:48:00,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4672,2024-01-15 09:48:14,PrivilegeUse,10.0.0.14,alee,DESKTOP-MKT-007,Normal activity,2,0x0
+7045,2024-01-15 09:48:32,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4728,2024-01-15 09:48:47,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4672,2024-01-15 09:48:53,PrivilegeUse,172.16.0.5,dthomas,SERVER-WEB-01,Normal activity,2,0x0
+4728,2024-01-15 09:49:17,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4672,2024-01-15 09:49:40,PrivilegeUse,10.0.0.5,rjones,SERVER-FILE-02,Normal activity,2,0x0
+7045,2024-01-15 09:49:51,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4720,2024-01-15 09:50:03,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4624,2024-01-15 09:50:25,SuccessLogon,172.16.0.5,rjones,DESKTOP-HR-018,Normal activity,2,0x0
+4720,2024-01-15 09:50:48,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+7045,2024-01-15 09:50:55,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4720,2024-01-15 09:51:08,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4663,2024-01-15 09:51:25,FileAccess,10.0.0.8,cjones,SERVER-FILE-02,Normal activity,2,0x0
+4720,2024-01-15 09:51:36,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4688,2024-01-15 09:51:49,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,cmd.exe /c whoami,0,0x0
+4663,2024-01-15 09:51:57,FileAccess,10.0.0.9,twilson,DESKTOP-FIN-011,Normal activity,2,0x0
+4624,2024-01-15 09:52:14,SuccessLogon,10.0.0.9,alee,DESKTOP-HR-042,Normal activity,2,0x0
+4720,2024-01-15 09:52:29,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4688,2024-01-15 09:52:50,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,reg.exe save HKLM\SAM,0,0x0
+4688,2024-01-15 09:53:10,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,net user /domain,0,0x0
+4672,2024-01-15 09:53:25,PrivilegeUse,10.0.0.8,dthomas,DESKTOP-HR-018,Normal activity,2,0x0
+4663,2024-01-15 09:53:49,FileAccess,10.0.0.8,alee,DESKTOP-FIN-011,Normal activity,2,0x0
+4624,2024-01-15 09:53:54,SuccessLogon,10.0.0.5,jsmith,DESKTOP-HR-018,Normal activity,2,0x0
+4728,2024-01-15 09:53:59,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+7045,2024-01-15 09:54:09,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4720,2024-01-15 09:54:14,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4624,2024-01-15 09:54:39,SuccessLogon,172.16.0.5,dthomas,DESKTOP-DEV-003,Normal activity,2,0x0
+7045,2024-01-15 09:55:04,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4698,2024-01-15 09:55:14,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4624,2024-01-15 09:55:31,SuccessLogon,192.168.1.105,twilson,DESKTOP-MKT-007,Normal activity,2,0x0
+4624,2024-01-15 09:55:56,SuccessLogon,192.168.1.105,hpatel,DESKTOP-MKT-007,Normal activity,2,0x0
+4698,2024-01-15 09:56:02,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4698,2024-01-15 09:56:17,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4672,2024-01-15 09:56:22,PrivilegeUse,192.168.1.100,kbrown,DESKTOP-DEV-003,Normal activity,2,0x0
+4720,2024-01-15 09:56:28,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4624,2024-01-15 09:56:34,SuccessLogon,192.168.1.100,kbrown,SERVER-WEB-01,Normal activity,2,0x0
+4663,2024-01-15 09:56:46,FileAccess,192.168.1.105,bsmith,SERVER-WEB-01,Normal activity,2,0x0
+4663,2024-01-15 09:56:54,FileAccess,10.0.0.9,dthomas,SERVER-DC-01,Normal activity,2,0x0
+4698,2024-01-15 09:57:07,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+7045,2024-01-15 09:57:28,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4688,2024-01-15 09:57:42,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,powershell -enc JAB,0,0x0
+4688,2024-01-15 09:57:54,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,powershell -enc JAB,0,0x0
+4672,2024-01-15 09:58:19,PrivilegeUse,10.0.0.8,mwalker,SERVER-WEB-01,Normal activity,2,0x0
+4698,2024-01-15 09:58:37,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4672,2024-01-15 09:58:48,PrivilegeUse,10.0.0.9,alee,SERVER-FILE-02,Normal activity,2,0x0
+4624,2024-01-15 09:58:57,SuccessLogon,10.0.0.8,mwalker,DESKTOP-HR-042,Normal activity,2,0x0
+4728,2024-01-15 09:59:14,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4672,2024-01-15 09:59:23,PrivilegeUse,10.0.0.5,alee,SERVER-DC-01,Normal activity,2,0x0
+4728,2024-01-15 09:59:28,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+7045,2024-01-15 09:59:42,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4624,2024-01-15 09:59:59,SuccessLogon,172.16.0.8,twilson,DESKTOP-HR-018,Normal activity,2,0x0
+4624,2024-01-15 10:00:10,SuccessLogon,10.0.0.14,rjones,SERVER-WEB-01,Normal activity,2,0x0
+4624,2024-01-15 10:00:35,SuccessLogon,172.16.0.8,kbrown,SERVER-FILE-02,Normal activity,2,0x0
+4728,2024-01-15 10:00:57,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4663,2024-01-15 10:01:03,FileAccess,10.0.0.7,bsmith,SERVER-WEB-01,Normal activity,2,0x0
+4672,2024-01-15 10:01:23,PrivilegeUse,10.0.0.12,jsmith,DESKTOP-FIN-011,Normal activity,2,0x0
+4688,2024-01-15 10:01:30,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,mimikatz.exe,0,0x0
+4720,2024-01-15 10:01:45,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4720,2024-01-15 10:02:03,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4720,2024-01-15 10:02:10,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4688,2024-01-15 10:02:29,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,powershell -enc JAB,0,0x0
+4624,2024-01-15 10:02:34,SuccessLogon,172.16.0.8,alee,DESKTOP-HR-042,Normal activity,2,0x0
+4720,2024-01-15 10:02:44,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+7045,2024-01-15 10:02:55,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4672,2024-01-15 10:03:19,PrivilegeUse,10.0.0.9,bsmith,SERVER-WEB-01,Normal activity,2,0x0
+7045,2024-01-15 10:03:25,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4663,2024-01-15 10:03:33,FileAccess,10.0.0.9,bsmith,DESKTOP-HR-042,Normal activity,2,0x0
+7045,2024-01-15 10:03:55,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4698,2024-01-15 10:04:02,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4720,2024-01-15 10:04:13,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4663,2024-01-15 10:04:38,FileAccess,10.0.0.9,twilson,DESKTOP-HR-018,Normal activity,2,0x0
+4672,2024-01-15 10:05:01,PrivilegeUse,10.0.0.8,kbrown,DESKTOP-MKT-002,Normal activity,2,0x0
+4672,2024-01-15 10:05:21,PrivilegeUse,172.16.0.5,bsmith,DESKTOP-HR-018,Normal activity,2,0x0
+4624,2024-01-15 10:05:38,SuccessLogon,192.168.1.105,bsmith,DESKTOP-HR-042,Normal activity,2,0x0
+4688,2024-01-15 10:05:53,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,powershell -enc JAB,0,0x0
+4720,2024-01-15 10:06:04,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4672,2024-01-15 10:06:17,PrivilegeUse,10.0.0.9,cjones,DESKTOP-FIN-011,Normal activity,2,0x0
+4688,2024-01-15 10:06:35,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,net user /domain,0,0x0
+4728,2024-01-15 10:06:59,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4688,2024-01-15 10:07:22,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,net user /domain,0,0x0
+4720,2024-01-15 10:07:27,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4663,2024-01-15 10:07:36,FileAccess,10.0.0.5,alee,SERVER-DC-01,Normal activity,2,0x0
+4720,2024-01-15 10:07:43,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4663,2024-01-15 10:07:53,FileAccess,10.0.0.8,twilson,DESKTOP-DEV-003,Normal activity,2,0x0
+4672,2024-01-15 10:08:09,PrivilegeUse,172.16.0.5,twilson,SERVER-WEB-01,Normal activity,2,0x0
+4672,2024-01-15 10:08:14,PrivilegeUse,10.0.0.14,alee,DESKTOP-MKT-007,Normal activity,2,0x0
+4720,2024-01-15 10:08:26,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4624,2024-01-15 10:08:31,SuccessLogon,10.0.0.12,jsmith,DESKTOP-HR-042,Normal activity,2,0x0
+4728,2024-01-15 10:08:50,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4720,2024-01-15 10:09:01,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4728,2024-01-15 10:09:22,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4720,2024-01-15 10:09:32,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4688,2024-01-15 10:09:43,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,cmd.exe /c whoami,0,0x0
+4624,2024-01-15 10:09:59,SuccessLogon,172.16.0.8,alee,SERVER-DC-01,Normal activity,2,0x0
+4728,2024-01-15 10:10:18,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4663,2024-01-15 10:10:23,FileAccess,10.0.0.12,cjones,DESKTOP-HR-042,Normal activity,2,0x0
+4663,2024-01-15 10:10:32,FileAccess,10.0.0.9,kbrown,SERVER-FILE-02,Normal activity,2,0x0
+4624,2024-01-15 10:10:42,SuccessLogon,172.16.0.5,rjones,SERVER-FILE-02,Normal activity,2,0x0
+4728,2024-01-15 10:10:51,AdminGroupAdd,185.220.101.45,backdoor_svc,SERVER-DC-01,A member was added to Domain Admins,0,0x0
+4624,2024-01-15 10:11:04,SuccessLogon,192.168.1.100,cjones,SERVER-FILE-02,Normal activity,2,0x0
+4698,2024-01-15 10:11:16,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4672,2024-01-15 10:11:34,PrivilegeUse,172.16.0.8,twilson,DESKTOP-HR-042,Normal activity,2,0x0
+4720,2024-01-15 10:11:43,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4672,2024-01-15 10:11:57,PrivilegeUse,10.0.0.8,rjones,DESKTOP-MKT-002,Normal activity,2,0x0
+4663,2024-01-15 10:12:20,FileAccess,172.16.0.8,rjones,DESKTOP-HR-018,Normal activity,2,0x0
+4672,2024-01-15 10:12:29,PrivilegeUse,10.0.0.14,dthomas,SERVER-WEB-01,Normal activity,2,0x0
+4624,2024-01-15 10:12:38,SuccessLogon,10.0.0.14,jsmith,SERVER-WEB-01,Normal activity,2,0x0
+4663,2024-01-15 10:12:58,FileAccess,172.16.0.8,mwalker,DESKTOP-DEV-003,Normal activity,2,0x0
+7045,2024-01-15 10:13:21,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4672,2024-01-15 10:13:44,PrivilegeUse,10.0.0.5,kbrown,SERVER-WEB-01,Normal activity,2,0x0
+4624,2024-01-15 10:13:50,SuccessLogon,172.16.0.5,mwalker,SERVER-FILE-02,Normal activity,2,0x0
+4624,2024-01-15 10:13:56,SuccessLogon,192.168.1.100,cjones,DESKTOP-FIN-011,Normal activity,2,0x0
+4663,2024-01-15 10:14:03,FileAccess,172.16.0.5,dthomas,DESKTOP-MKT-002,Normal activity,2,0x0
+4624,2024-01-15 10:14:10,SuccessLogon,172.16.0.8,dthomas,DESKTOP-HR-018,Normal activity,2,0x0
+4698,2024-01-15 10:14:18,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+7045,2024-01-15 10:14:36,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+7045,2024-01-15 10:14:50,ServiceInstalled,185.220.101.45,SYSTEM,SERVER-DC-01,A new service was installed: svc_updater32,0,0x0
+4698,2024-01-15 10:15:14,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4624,2024-01-15 10:15:32,SuccessLogon,172.16.0.5,hpatel,DESKTOP-HR-042,Normal activity,2,0x0
+4624,2024-01-15 10:15:40,SuccessLogon,10.0.0.8,alee,SERVER-FILE-02,Normal activity,2,0x0
+4624,2024-01-15 10:16:02,SuccessLogon,10.0.0.5,rjones,DESKTOP-DEV-003,Normal activity,2,0x0
+4688,2024-01-15 10:16:15,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,mimikatz.exe,0,0x0
+4720,2024-01-15 10:16:25,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4698,2024-01-15 10:16:46,ScheduledTaskCreated,185.220.101.45,administrator,SERVER-DC-01,A scheduled task was created: WindowsUpdateHelper,0,0x0
+4688,2024-01-15 10:16:53,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,mimikatz.exe,0,0x0
+4624,2024-01-15 10:17:04,SuccessLogon,192.168.1.100,bsmith,SERVER-DC-01,Normal activity,2,0x0
+4663,2024-01-15 10:17:19,FileAccess,10.0.0.12,dthomas,DESKTOP-FIN-011,Normal activity,2,0x0
+4624,2024-01-15 10:17:29,SuccessLogon,192.168.1.105,kbrown,DESKTOP-DEV-003,Normal activity,2,0x0
+4624,2024-01-15 10:17:47,SuccessLogon,172.16.0.5,bsmith,SERVER-FILE-02,Normal activity,2,0x0
+4672,2024-01-15 10:18:08,PrivilegeUse,10.0.0.7,twilson,SERVER-FILE-02,Normal activity,2,0x0
+4663,2024-01-15 10:18:13,FileAccess,10.0.0.8,kbrown,DESKTOP-FIN-011,Normal activity,2,0x0
+4688,2024-01-15 10:18:34,ProcessCreated,185.220.101.45,administrator,SERVER-DC-01,powershell -enc JAB,0,0x0
+4663,2024-01-15 10:18:40,FileAccess,192.168.1.105,rjones,DESKTOP-FIN-011,Normal activity,2,0x0
+4663,2024-01-15 10:19:04,FileAccess,10.0.0.12,hpatel,DESKTOP-MKT-002,Normal activity,2,0x0
+4663,2024-01-15 10:19:19,FileAccess,172.16.0.5,dthomas,DESKTOP-MKT-002,Normal activity,2,0x0
+4672,2024-01-15 10:19:40,PrivilegeUse,10.0.0.9,dthomas,DESKTOP-FIN-011,Normal activity,2,0x0
+4720,2024-01-15 10:19:52,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4720,2024-01-15 10:20:08,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4624,2024-01-15 10:20:30,SuccessLogon,192.168.1.100,twilson,DESKTOP-HR-042,Normal activity,2,0x0
+4720,2024-01-15 10:20:46,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4720,2024-01-15 10:20:58,AccountCreated,185.220.101.45,backdoor_svc,SERVER-DC-01,A user account was created,0,0x0
+4624,2024-01-15 10:21:03,SuccessLogon,172.16.0.8,twilson,DESKTOP-MKT-002,Normal activity,2,0x0
+4663,2024-01-15 10:21:10,FileAccess,10.0.0.12,cjones,DESKTOP-HR-042,Normal activity,2,0x0
+4624,2024-01-15 10:21:21,SuccessLogon,10.0.0.7,rjones,DESKTOP-DEV-003,Normal activity,2,0x0
